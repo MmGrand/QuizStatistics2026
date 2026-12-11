@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Максим",
+    "games": 133,
+    "avgPlace": 3.77,
+    "bestPlace": 1,
+    "topOrganization": "Смузи"
+  },
+  {
+    "name": "Полина",
+    "games": 96,
+    "avgPlace": 3.56,
+    "bestPlace": 1,
+    "topOrganization": "Смузи"
+  },
+  {
+    "name": "Влад",
+    "games": 64,
+    "avgPlace": 3.81,
+    "bestPlace": 1,
+    "topOrganization": "Смузи"
+  },
+  {
+    "name": "Аня",
+    "games": 53,
+    "avgPlace": 3.53,
+    "bestPlace": 1,
+    "topOrganization": "Смузи"
+  },
+  {
+    "name": "Леша",
+    "games": 49,
+    "avgPlace": 4.16,
+    "bestPlace": 1,
+    "topOrganization": "Смузи"
+  },
+  {
+    "name": "Вова",
+    "games": 43,
+    "avgPlace": 3.26,
+    "bestPlace": 1,
+    "topOrganization": "Музон"
+  },
+  {
+    "name": "Саша",
+    "games": 35,
+    "avgPlace": 3.77,
+    "bestPlace": 1,
+    "topOrganization": "Смузи"
+  },
+  {
+    "name": "Настя Аста",
+    "games": 31,
+    "avgPlace": 3.74,
+    "bestPlace": 1,
+    "topOrganization": "Музон / Смузи"
+  },
+  {
+    "name": "Андрей",
+    "games": 23,
+    "avgPlace": 2.74,
+    "bestPlace": 1,
+    "topOrganization": "Смузи"
+  },
+  {
+    "name": "Катя",
+    "games": 17,
+    "avgPlace": 2.53,
+    "bestPlace": 1,
+    "topOrganization": "Музон"
+  },
+  {
+    "name": "Соня",
+    "games": 16,
+    "avgPlace": 4.31,
+    "bestPlace": 1,
+    "topOrganization": "Музон / Смузи"
+  },
+  {
+    "name": "Денис",
+    "games": 6,
+    "avgPlace": 2.67,
+    "bestPlace": 1,
+    "topOrganization": "Смузи"
+  },
+  {
+    "name": "Настя днище",
+    "games": 5,
+    "avgPlace": 3.0,
+    "bestPlace": 1,
+    "topOrganization": "Смузи"
+  },
+  {
+    "name": "Полина литл",
+    "games": 4,
+    "avgPlace": 5.5,
+    "bestPlace": 1,
+    "topOrganization": "Музон"
+  }
+]

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#201e19">
+  <title>ПоДДержите мое пиво · Сезон 2026</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#timeline">К таймлайну</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="mug" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h18v15a2 2 0 0 1-2 2H8a3 3 0 0 1-3-3zM23 13h3q4 0 3 4l-1 4q-1 2-5 2M10 15v8m5-8v8"/><path d="M5 11c-4-3-1-8 3-7 2-4 8-3 9 0 5-2 9 3 6 7Z"/></g></symbol>
+  </svg>
+  <div class="beer-backdrop" aria-hidden="true">
+    <div class="beer-fill">
+      <div class="effervescence"></div>
+      <svg class="foam-line" viewBox="0 0 640 32" preserveAspectRatio="none">
+        <path fill="#fff1d2" d="M0 10Q80 -2 160 10T320 10T480 10T640 10V25Q560 37 480 25T320 25T160 25T0 25Z"/>
+      </svg>
+    </div>
+  </div>
+  <header class="mast"><div class="wrap mast-inner">
+    <a class="brand" href="#top"><svg aria-hidden="true"><use href="#mug"/></svg>ПоДДержите мое пиво</a>
+    <nav aria-label="Основная навигация"><a href="#timeline">Хроника</a><a href="#year-stats">Итоги года</a></nav>
+  </div></header>
+  <main>
+    <section class="hero wrap" aria-labelledby="team"><div class="hero-copy">
+      <p class="kicker"><span class="rule"></span> Квиз-сезон <span class="year">2026</span></p>
+      <h1 id="team">ПоДДержите<br><em>мое пиво</em></h1>
+      <p class="slogan">Наш год за квизовым столом</p>
+      <a class="cta" href="#timeline">Листать сезон <span aria-hidden="true">↓</span></a>
+    </div></section>
+    <div id="status" role="status" class="wrap">Загружаем сезон…</div>
+    <div id="report" hidden>
+      <div class="scoreband"><dl id="headline" class="wrap"></dl></div>
+      <section id="timeline" class="paper"><div class="wrap">
+        <p class="kicker"><span class="rule"></span> Январь — декабрь</p>
+        <h2>Хроника сезона</h2>
+        <nav class="months-nav" aria-label="Перейти к месяцу" id="month-links"></nav>
+        <div id="months"></div>
+      </div></section>
+      <section id="year-stats" class="annual"><div class="wrap">
+        <p class="kicker"><span class="rule"></span> Статистика команды</p>
+        <h2>Итоги года</h2><div id="totals"></div><div id="tables"></div>
+      </div></section>
+    </div>
+  </main>
+  <footer><div class="wrap"><a class="brand" href="#top"><svg aria-hidden="true"><use href="#mug"/></svg>ПоДДержите мое пиво</a><span>Сезон <span class="year">2026</span></span><a href="#top" aria-label="Вернуться в начало">Наверх ↑</a></div></footer>
+  <noscript>Включите JavaScript, чтобы посмотреть статистику команды.</noscript>
+</body>
+</html>

@@ -1,0 +1,274 @@
+{
+  "year": 2026,
+  "totalGames": 137,
+  "totalPlayers": 14,
+  "byMonth": [
+    {
+      "month": 1,
+      "games": 12,
+      "avgPlace": 4.58,
+      "bestPlace": 2,
+      "players": 10
+    },
+    {
+      "month": 2,
+      "games": 10,
+      "avgPlace": 2.6,
+      "bestPlace": 1,
+      "players": 10
+    },
+    {
+      "month": 3,
+      "games": 13,
+      "avgPlace": 3.92,
+      "bestPlace": 1,
+      "players": 11
+    },
+    {
+      "month": 4,
+      "games": 14,
+      "avgPlace": 4.79,
+      "bestPlace": 1,
+      "players": 8
+    },
+    {
+      "month": 5,
+      "games": 14,
+      "avgPlace": 4.07,
+      "bestPlace": 1,
+      "players": 9
+    },
+    {
+      "month": 6,
+      "games": 15,
+      "avgPlace": 3.93,
+      "bestPlace": 1,
+      "players": 10
+    },
+    {
+      "month": 7,
+      "games": 6,
+      "avgPlace": 3.17,
+      "bestPlace": 1,
+      "players": 9
+    },
+    {
+      "month": 8,
+      "games": 15,
+      "avgPlace": 2.93,
+      "bestPlace": 1,
+      "players": 11
+    },
+    {
+      "month": 9,
+      "games": 15,
+      "avgPlace": 3.13,
+      "bestPlace": 1,
+      "players": 11
+    },
+    {
+      "month": 10,
+      "games": 12,
+      "avgPlace": 4.17,
+      "bestPlace": 1,
+      "players": 12
+    },
+    {
+      "month": 11,
+      "games": 9,
+      "avgPlace": 3.44,
+      "bestPlace": 1,
+      "players": 10
+    },
+    {
+      "month": 12,
+      "games": 2,
+      "avgPlace": 2.0,
+      "bestPlace": 1,
+      "players": 6
+    }
+  ],
+  "byPlace": {
+    "1": 26,
+    "2": 22,
+    "3": 24,
+    "4": 26,
+    "5": 17,
+    "6": 4,
+    "7": 7,
+    "8": 2,
+    "9": 4,
+    "10": 3,
+    "12": 2
+  },
+  "byOrganization": [
+    {
+      "name": "Смузи",
+      "games": 49,
+      "avgPlace": 3.24
+    },
+    {
+      "name": "КП",
+      "games": 20,
+      "avgPlace": 4.35
+    },
+    {
+      "name": "Музон",
+      "games": 20,
+      "avgPlace": 4.6
+    },
+    {
+      "name": "Шейкер",
+      "games": 17,
+      "avgPlace": 3.94
+    },
+    {
+      "name": "Хит Квиз",
+      "games": 7,
+      "avgPlace": 3.29
+    },
+    {
+      "name": "Биг сити квиз",
+      "games": 4,
+      "avgPlace": 3.0
+    },
+    {
+      "name": "Вау квиз",
+      "games": 4,
+      "avgPlace": 3.5
+    },
+    {
+      "name": "Туц Туц Quiz",
+      "games": 4,
+      "avgPlace": 3.5
+    },
+    {
+      "name": "Хит квиз",
+      "games": 4,
+      "avgPlace": 4.0
+    },
+    {
+      "name": "1703 квиз",
+      "games": 2,
+      "avgPlace": 1.0
+    },
+    {
+      "name": "ВсемКвиз",
+      "games": 2,
+      "avgPlace": 5.5
+    },
+    {
+      "name": "Квизня",
+      "games": 2,
+      "avgPlace": 4.0
+    },
+    {
+      "name": "Bubo",
+      "games": 1,
+      "avgPlace": 4.0
+    },
+    {
+      "name": "Прием квиз",
+      "games": 1,
+      "avgPlace": 1.0
+    }
+  ],
+  "byVenue": [
+    {
+      "name": "Q-LOFT",
+      "games": 31
+    },
+    {
+      "name": "Братцы Кебабцы",
+      "games": 13
+    },
+    {
+      "name": "Евгенич",
+      "games": 12
+    },
+    {
+      "name": "Амра",
+      "games": 10
+    },
+    {
+      "name": "Мансарда Поднебесная",
+      "games": 10
+    },
+    {
+      "name": "Фасоль",
+      "games": 8
+    },
+    {
+      "name": "Beer House",
+      "games": 6
+    },
+    {
+      "name": "Барбекю",
+      "games": 6
+    },
+    {
+      "name": "Индюк",
+      "games": 5
+    },
+    {
+      "name": "Грудки",
+      "games": 4
+    },
+    {
+      "name": "Паберти",
+      "games": 4
+    },
+    {
+      "name": "Соус",
+      "games": 4
+    },
+    {
+      "name": "Хулиганы",
+      "games": 4
+    },
+    {
+      "name": "Алые паруса",
+      "games": 3
+    },
+    {
+      "name": "ЧП",
+      "games": 3
+    },
+    {
+      "name": "BlackWood",
+      "games": 2
+    },
+    {
+      "name": "Большая кухня",
+      "games": 2
+    },
+    {
+      "name": "Паркинг",
+      "games": 2
+    },
+    {
+      "name": "Росси",
+      "games": 2
+    },
+    {
+      "name": "Руки ВВерх!",
+      "games": 2
+    },
+    {
+      "name": "Вокзал",
+      "games": 1
+    },
+    {
+      "name": "Комод",
+      "games": 1
+    },
+    {
+      "name": "Место Встреч",
+      "games": 1
+    },
+    {
+      "name": "Поправка",
+      "games": 1
+    }
+  ]
+}

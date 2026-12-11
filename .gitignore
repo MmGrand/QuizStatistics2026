@@ -1,0 +1,22 @@
+# По умолчанию новые файлы остаются локальными.
+*
+!/.gitignore
+!/README.md
+!/index.html
+!/css/
+!/css/style.css
+!/js/
+!/js/main.js
+!/js/slider.js
+!/js/beer-animation.js
+!/data/
+!/data/games.json
+!/data/players.json
+!/data/stats.json
+!/scripts/
+!/scripts/prepare_data.py
+!/photos/
+!/photos/[0-3][0-9]-[0-1][0-9]*.[jJ][pP][gG]
+!/photos/[0-3][0-9]-[0-1][0-9]*.[jJ][pP][eE][gG]
+!/photos/[0-3][0-9]-[0-1][0-9]*.[pP][nN][gG]
+!/photos/[0-3][0-9]-[0-1][0-9]*.[wW][eE][bB][pP]
